@@ -1,0 +1,1547 @@
+{
+  "cases": [
+    {
+      "actual": [
+        13,
+        14,
+        15,
+        120,
+        "x",
+        65536,
+        131072,
+        33,
+        8
+      ],
+      "case": "constants_and_types",
+      "expected": [
+        13,
+        14,
+        15,
+        120,
+        "x",
+        65536,
+        131072,
+        33,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "case": "keylet_namespace_and_inputs",
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "case": "generic_gate_order_claim_credentials",
+      "expected": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tfUniversalMask",
+        "tfUniversalMask",
+        "tfPayChanClaimMask",
+        "allow-any",
+        "allow-any"
+      ],
+      "case": "flags_masks_fix1543",
+      "expected": [
+        "tfUniversalMask",
+        "tfUniversalMask",
+        "tfPayChanClaimMask",
+        "allow-any",
+        "allow-any"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "ed25519",
+        "secp256k1",
+        "secp256k1",
+        null,
+        null,
+        null
+      ],
+      "case": "public_key_type_bounds",
+      "expected": [
+        "ed25519",
+        "secp256k1",
+        "secp256k1",
+        null,
+        null,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temDST_IS_SRC",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "create_preflight_amount_dst_pubkey_order",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temDST_IS_SRC",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "create_preflight_settle_delay_unvalidated",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "terNO_ACCOUNT",
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecUNFUNDED",
+        "tesSUCCESS"
+      ],
+      "case": "create_preclaim_reserve_equality",
+      "expected": [
+        "terNO_ACCOUNT",
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecUNFUNDED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecNO_DST"
+      ],
+      "case": "create_preclaim_reserve_before_dst",
+      "expected": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecNO_DST"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS",
+        "tecNO_TARGET",
+        "tesSUCCESS",
+        "tecNO_PERMISSION",
+        "tecNO_PERMISSION"
+      ],
+      "case": "create_preclaim_dst_checks_order",
+      "expected": [
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS",
+        "tecNO_TARGET",
+        "tesSUCCESS",
+        "tecNO_PERMISSION",
+        "tecNO_PERMISSION"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecEXPIRED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "create_apply_cancelafter_fix_gate",
+      "expected": [
+        "tecEXPIRED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          1,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "case": "create_apply_success_nodes_fields",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecDIR_FULL",
+          0,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          0,
+          true,
+          false,
+          false,
+          false
+        ]
+      ],
+      "case": "create_apply_dir_full_partial",
+      "expected": [
+        [
+          "tecDIR_FULL",
+          0,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          0,
+          true,
+          false,
+          false,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "case": "fund_preflight_amount",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNO_ENTRY",
+          100,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          1000,
+          false,
+          -1
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          null,
+          false,
+          -1
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1001,
+          false,
+          0
+        ]
+      ],
+      "case": "fund_missing_and_expired_close_anyone",
+      "expected": [
+        [
+          "tecNO_ENTRY",
+          100,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          1000,
+          false,
+          -1
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          null,
+          false,
+          -1
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1001,
+          false,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_PERMISSION",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "case": "fund_owner_only_after_expiry_check",
+      "expected": [
+        "tecNO_PERMISSION",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_EXPIRATION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "fund_expiration_extension_min",
+      "expected": [
+        "temBAD_EXPIRATION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "temBAD_EXPIRATION",
+          100,
+          1050,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1050,
+          true,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1099,
+          true,
+          0
+        ]
+      ],
+      "case": "fund_expiration_grandfather_existing",
+      "expected": [
+        [
+          "temBAD_EXPIRATION",
+          100,
+          1050,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1050,
+          true,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          1099,
+          true,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecINSUFFICIENT_RESERVE",
+          100,
+          2000,
+          true,
+          0
+        ],
+        [
+          "tecNO_DST",
+          100,
+          2000,
+          true,
+          0
+        ],
+        [
+          "temBAD_EXPIRATION",
+          100,
+          null,
+          false,
+          0
+        ]
+      ],
+      "case": "fund_extension_partial_before_reserve",
+      "expected": [
+        [
+          "tecINSUFFICIENT_RESERVE",
+          100,
+          2000,
+          true,
+          0
+        ],
+        [
+          "tecNO_DST",
+          100,
+          2000,
+          true,
+          0
+        ],
+        [
+          "temBAD_EXPIRATION",
+          100,
+          null,
+          false,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecUNFUNDED",
+        "tesSUCCESS"
+      ],
+      "case": "fund_reserve_owner_count_not_plus_one",
+      "expected": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecUNFUNDED",
+        "tecUNFUNDED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecNO_DST",
+        "tesSUCCESS"
+      ],
+      "case": "fund_dst_missing_after_reserve_no_depositauth",
+      "expected": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecNO_DST",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          150,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          101,
+          2000,
+          true,
+          0
+        ]
+      ],
+      "case": "fund_success_amount_owner_unchanged",
+      "expected": [
+        [
+          "tesSUCCESS",
+          150,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          101,
+          2000,
+          true,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preflight_amounts_order",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preflight_close_renew_malformed",
+      "expected": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preflight_signature_requirements",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "temBAD_SIGNATURE",
+        "temMALFORMED",
+        "temBAD_AMOUNT"
+      ],
+      "case": "claim_preflight_signature_verify_and_auth_amount",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_SIGNATURE",
+        "temMALFORMED",
+        "temBAD_AMOUNT"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temBAD_SIGNATURE"
+      ],
+      "case": "claim_preflight_credentials_fields_last",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temBAD_SIGNATURE"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tecBAD_CREDENTIALS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preclaim_credentials_gate",
+      "expected": [
+        "tesSUCCESS",
+        "tecBAD_CREDENTIALS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNO_TARGET",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_missing_and_third_party",
+      "expected": [
+        [
+          "tecNO_TARGET",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1000,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          true
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          1001,
+          false
+        ]
+      ],
+      "case": "claim_apply_expired_close_anyone_equality",
+      "expected": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1000,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          true
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          1001,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "temBAD_SIGNATURE",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_dst_needs_signature_src_does_not",
+      "expected": [
+        [
+          "temBAD_SIGNATURE",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "temBAD_SIGNER",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_wrong_signer_key",
+      "expected": [
+        [
+          "temBAD_SIGNER",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          70,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_balance_bounds_monotonic",
+      "expected": [
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecUNFUNDED_PAYMENT",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          70,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNO_DST",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_TARGET",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_dst_missing_and_disallowxrp",
+      "expected": [
+        [
+          "tecNO_DST",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_TARGET",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tecEXPIRED",
+          30,
+          0,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_deposit_auth",
+      "expected": [
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          50,
+          20,
+          null,
+          false
+        ],
+        [
+          "tecEXPIRED",
+          30,
+          0,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          31,
+          1,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          99,
+          69,
+          null,
+          false
+        ]
+      ],
+      "case": "claim_apply_delta_payment",
+      "expected": [
+        [
+          "tesSUCCESS",
+          31,
+          1,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          99,
+          69,
+          null,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          5000,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          50,
+          20,
+          5000,
+          false
+        ]
+      ],
+      "case": "claim_renew_src_only_clears_expiration_not_cancelafter",
+      "expected": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          30,
+          0,
+          5000,
+          false
+        ],
+        [
+          "tecNO_PERMISSION",
+          50,
+          20,
+          5000,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          0,
+          null,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          70,
+          null,
+          true
+        ]
+      ],
+      "case": "claim_close_dst_or_dry_immediate",
+      "expected": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          null,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          0,
+          null,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          100,
+          70,
+          null,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1050,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1000,
+          false
+        ]
+      ],
+      "case": "claim_close_src_settle_delay_expiration",
+      "expected": [
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1050,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          30,
+          0,
+          1000,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          70,
+          -1,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          -1,
+          true,
+          true
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          70,
+          -1,
+          true,
+          false
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          0,
+          false,
+          true
+        ]
+      ],
+      "case": "close_channel_refund_owner_dir",
+      "expected": [
+        [
+          "tesSUCCESS",
+          70,
+          -1,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          -1,
+          true,
+          true
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          70,
+          -1,
+          true,
+          false
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          0,
+          false,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecHAS_OBLIGATIONS",
+        "deletable",
+        "tecHAS_OBLIGATIONS"
+      ],
+      "case": "account_delete_obligation",
+      "expected": [
+        "tecHAS_OBLIGATIONS",
+        "deletable",
+        "tecHAS_OBLIGATIONS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        70,
+        0,
+        100,
+        -10
+      ],
+      "case": "invariant_xrp_not_created_paychan",
+      "expected": [
+        70,
+        0,
+        100,
+        -10
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          40,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          0,
+          1100,
+          true
+        ]
+      ],
+      "case": "lifecycle_create_claim_close",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          40,
+          null,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          0,
+          1100,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          40,
+          0,
+          1100,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          150,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          2000,
+          true,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          2000,
+          false,
+          -1
+        ]
+      ],
+      "case": "lifecycle_create_fund_expire_close",
+      "expected": [
+        [
+          "tesSUCCESS",
+          150,
+          null,
+          false,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          2000,
+          true,
+          0
+        ],
+        [
+          "tesSUCCESS",
+          150,
+          2000,
+          false,
+          -1
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        -299,
+        -298,
+        -296,
+        -282,
+        -279,
+        -273,
+        -272,
+        -195,
+        -192,
+        -96,
+        0,
+        104,
+        121,
+        124,
+        129,
+        138,
+        139,
+        140,
+        141,
+        143,
+        148,
+        151,
+        193
+      ],
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -298,
+        -296,
+        -282,
+        -279,
+        -273,
+        -272,
+        -195,
+        -192,
+        -96,
+        0,
+        104,
+        121,
+        124,
+        129,
+        138,
+        139,
+        140,
+        141,
+        143,
+        148,
+        151,
+        193
+      ],
+      "pass": true
+    },
+    {
+      "actual": "d22da6c33298419daf7f55aaa0406e4c20c41fadb7611205c99c235685d00e54",
+      "case": "constants_canonical_sha256_full",
+      "expected": "d22da6c33298419daf7f55aaa0406e4c20c41fadb7611205c99c235685d00e54",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "d22da6c33298419daf7f55aaa0406e4c20c41fadb7611205c99c235685d00e54",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
